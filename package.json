@@ -4,14 +4,14 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-  "dev": "vite",
-  "build": "vite build",
-  "build:github": "vite build --mode github",
-  "lint": "oxlint",
-  "preview": "vite preview",
-  "predeploy": "npm run build:github",
-  "deploy": "gh-pages -d dist"
-},
+    "dev": "node init && vite",
+    "build": "node init && vite build",
+    "build:github": "node init && vite build --mode github",
+    "lint": "oxlint",
+    "preview": "vite preview",
+    "predeploy": "npm run build:github",
+    "deploy": "gh-pages -d dist"
+  },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.2",
     "framer-motion": "^12.42.2",
